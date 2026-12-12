@@ -7,9 +7,7 @@
 ![Clouds](https://img.shields.io/badge/Clouds-AWS%20%7C%20Azure%20%7C%20GCP-lightgrey)
 ![Framework](https://img.shields.io/badge/NIST-SP%20800--207-red)
 
-> **Smart India Hackathon (SIH) Submission**
-> Problem Statement ID: `<SIH26156>
->` · Team Name: `<TRUSTMATRIX>`
+
 
 A real-time system that watches **AWS, Azure and GCP** audit logs, scores every event with an **ensemble of three ML models**, computes a **Zero Trust Trust Score**, and enforces a decision: **ALLOW / MFA REQUIRED / BLOCK / CRITICAL BLOCK**. Everything is visible on a live dashboard.
 
